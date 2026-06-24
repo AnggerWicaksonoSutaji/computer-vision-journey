@@ -18,4 +18,4 @@ else:
 
 # gambar akan divisualisasikan atau ditampilkan di layar
 cv2.imshow('hari pertama', image)
-cv2.waitKey(3000)
+cv2.waitKey(0)
