@@ -13,7 +13,8 @@ while ret:
     
     if ret:
         cv2.imshow('Video', frame)  # menampilkan frame yang dibaca
-        cv2.waitKey(33)  # menunggu selama 25ms sebelum menampilkan frame berikutnya 
+        if  cv2.waitKey(33) & 0xFF == ord('q') :  # menunggu tombol 'q' untuk keluar
+            break
         
 video.release()  # melepaskan sumber daya video setelah selesai
 cv2.destroyAllWindows()  # menutup semua jendela yang dibuka oleh OpenCV
